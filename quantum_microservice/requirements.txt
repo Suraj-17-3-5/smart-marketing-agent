@@ -1,0 +1,4 @@
+flask==3.0.0
+flask-cors==4.0.0
+dimod==0.12.14
+dwave-neal==0.6.0
